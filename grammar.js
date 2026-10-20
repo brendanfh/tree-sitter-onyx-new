@@ -164,6 +164,7 @@ module.exports = grammar({
         $.scope_directive,
         $.init_declaration,
         $.foreign_block_declaration,
+        $.object_block_declaration,
       ),
 
     load_directive: ($) =>
@@ -363,6 +364,7 @@ module.exports = grammar({
         $.match_declaration,
         $.init_declaration,
         $.foreign_block_declaration,
+        $.object_block_declaration,
         $.compiler_extension_declaration,
         $._expression,
       ),
@@ -461,6 +463,23 @@ module.exports = grammar({
         field("module_name", $._expression),
         "{",
         body($, $._top),
+        "}",
+      ),
+
+    object_block_declaration: ($) =>
+      seq(
+        alias("#object", $.compiler_directive),
+        field("filename", $._expression),
+        "{",
+        body($, choice($._top, $.provide_directive)),
+        "}",
+      ),
+
+    provide_directive: ($) =>
+      seq(
+        alias("#provide", $.compiler_directive),
+        "{",
+        body($, alias($._top_level_binding_declaration, $.binding_declaration)),
         "}",
       ),
 

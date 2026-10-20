@@ -361,6 +361,10 @@
         {
           "type": "SYMBOL",
           "name": "foreign_block_declaration"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "object_block_declaration"
         }
       ]
     },
@@ -1534,6 +1538,10 @@
         },
         {
           "type": "SYMBOL",
+          "name": "object_block_declaration"
+        },
+        {
+          "type": "SYMBOL",
           "name": "compiler_extension_declaration"
         },
         {
@@ -2054,6 +2062,122 @@
                   {
                     "type": "SYMBOL",
                     "name": "_top"
+                  },
+                  {
+                    "type": "SYMBOL",
+                    "name": "_semi"
+                  }
+                ]
+              },
+              {
+                "type": "STRING",
+                "value": ";"
+              }
+            ]
+          }
+        },
+        {
+          "type": "STRING",
+          "value": "}"
+        }
+      ]
+    },
+    "object_block_declaration": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "STRING",
+            "value": "#object"
+          },
+          "named": true,
+          "value": "compiler_directive"
+        },
+        {
+          "type": "FIELD",
+          "name": "filename",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_expression"
+          }
+        },
+        {
+          "type": "STRING",
+          "value": "{"
+        },
+        {
+          "type": "REPEAT",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "SEQ",
+                "members": [
+                  {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "SYMBOL",
+                        "name": "_top"
+                      },
+                      {
+                        "type": "SYMBOL",
+                        "name": "provide_directive"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "SYMBOL",
+                    "name": "_semi"
+                  }
+                ]
+              },
+              {
+                "type": "STRING",
+                "value": ";"
+              }
+            ]
+          }
+        },
+        {
+          "type": "STRING",
+          "value": "}"
+        }
+      ]
+    },
+    "provide_directive": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "STRING",
+            "value": "#provide"
+          },
+          "named": true,
+          "value": "compiler_directive"
+        },
+        {
+          "type": "STRING",
+          "value": "{"
+        },
+        {
+          "type": "REPEAT",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "SEQ",
+                "members": [
+                  {
+                    "type": "ALIAS",
+                    "content": {
+                      "type": "SYMBOL",
+                      "name": "_top_level_binding_declaration"
+                    },
+                    "named": true,
+                    "value": "binding_declaration"
                   },
                   {
                     "type": "SYMBOL",
