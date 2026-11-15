@@ -100,7 +100,7 @@ module.exports = grammar({
   extras: ($) => [$.comment, /[ \t\r\n]/],
   inline: ($) => [],
   word: ($) => $.identifier,
-  conflicts: ($) => [],
+  conflicts: ($) => [[$.parameter_list, $._quick_params]],
   externals: ($) => [$.automatic_semicolon, $.multi_line_string],
 
   rules: {
@@ -172,6 +172,7 @@ module.exports = grammar({
         "#",
         choice(
           "load",
+          "load_recursive",
           "load_all",
           "load_all_recursive",
           "load_path",
@@ -479,8 +480,20 @@ module.exports = grammar({
       seq(
         alias("#provide", $.compiler_directive),
         "{",
-        body($, alias($._top_level_binding_declaration, $.binding_declaration)),
+        body(
+          $,
+          choice(
+            $.namespace_directive,
+            alias($._top_level_binding_declaration, $.binding_declaration),
+          ),
+        ),
         "}",
+      ),
+
+    namespace_directive: ($) =>
+      seq(
+        alias("#namespace", $.compiler_directive),
+        field("name", alias($._expression, $.expression)),
       ),
 
     compiler_extension_declaration: ($) =>
@@ -528,7 +541,15 @@ module.exports = grammar({
           seq(
             "$",
             alias($.identifier, $.polymorphic_variable),
-            optional(seq("/", $._factor)),
+            optional(
+              seq(
+                "/",
+                choice(
+                  $._factor,
+                  seq("{", commas($, $._factor), "}"),
+                ),
+              ),
+            ),
           ),
           alias(seq("typeof", field("expr", $._expression)), $.typeof_type),
           alias("#Self", $.compiler_directive),
@@ -564,6 +585,7 @@ module.exports = grammar({
       seq(
         alias("struct", $.keyword),
         optional(field("parameters", $.parameter_list)),
+        optional($.where_clause),
         repeat(alias($._struct_directives, $.compiler_directive)),
         "{",
         body($, choice($.binding_declaration, $.struct_field_declaration)),
@@ -598,6 +620,7 @@ module.exports = grammar({
       seq(
         alias("union", $.keyword),
         optional(field("parameters", $.parameter_list)),
+        optional($.where_clause),
         "{",
         body($, choice($.binding_declaration, $.union_field_declaration)),
         "}",
@@ -653,10 +676,32 @@ module.exports = grammar({
         ),
       ),
 
+    _capture_clause: ($) =>
+      seq(
+        alias("use", $.keyword),
+        optional(alias("#stack_alloc", $.compiler_directive)),
+        field("captures", $.capture_list),
+      ),
+
+    capture_list: ($) =>
+      seq(
+        "(",
+        commas($, seq(optional(alias("&", $.operator)), $.identifier)),
+        ")",
+      ),
+
+    where_clause: ($) =>
+      seq(
+        optional($.automatic_semicolon),
+        alias("where", $.keyword),
+        list1($._comma, $._expression),
+      ),
+
     function_header: ($) =>
       prec.left(
         seq(
           $.parameter_list,
+          optional($._capture_clause),
           optional(
             choice(
               "=>",
@@ -679,10 +724,11 @@ module.exports = grammar({
                     ")",
                   ),
                 ),
-                repeat($.function_directive),
               ),
             ),
           ),
+          optional($.where_clause),
+          repeat($.function_directive),
         ),
       ),
 
@@ -713,18 +759,35 @@ module.exports = grammar({
     _quick_params: ($) =>
       choice(
         field("parameter", $.identifier),
-        seq("(", $._ident_list, ")"),
+        seq("(", optional($._ident_list), ")"),
       ),
 
     quick_function_expression: ($) =>
-      prec(30, seq($._quick_params, "=>", field("body", $._expression))),
+      prec.dynamic(
+        1,
+        prec.right(
+          seq(
+            $._quick_params,
+            optional($._capture_clause),
+            "=>",
+            field("body", $._expression),
+          ),
+        ),
+      ),
 
     quick_function_definition: ($) =>
-      prec(
-        30,
-        choice(
-          $.quick_function_expression,
-          seq($._quick_params, "=>", alias($.block, $.function_body)),
+      prec.dynamic(
+        1,
+        prec.right(
+          choice(
+            $.quick_function_expression,
+            seq(
+              $._quick_params,
+              optional($._capture_clause),
+              "=>",
+              alias($.block, $.function_body),
+            ),
+          ),
         ),
       ),
 
@@ -808,17 +871,26 @@ module.exports = grammar({
     continue_statement: ($) => repeat1(alias("continue", $.keyword)),
     fallthrough_statement: ($) => repeat1(alias("fallthrough", $.keyword)),
 
+    _optional_extract: ($) =>
+      seq(
+        alias("as", $.keyword),
+        optional(alias("&", $.operator)),
+        field("name", $.identifier),
+      ),
+
     if_statement: ($) =>
       prec.right(
         seq(
           alias("if", $.keyword),
           optional(seq(field("initializer", $._statement), $._semi)),
           field("condition", $._expression),
+          optional($._optional_extract),
           field("if_true", $.block),
           repeat(
             seq(
               alias("elseif", $.keyword),
               field("condition", $._expression),
+              optional($._optional_extract),
               $.block,
             ),
           ),
@@ -836,9 +908,21 @@ module.exports = grammar({
         seq(
           alias("while", $.keyword),
           optional(seq(field("initializer", $._statement), $._semi)),
-          optional(alias("defer", $.keyword)),
+          optional(
+            choice(
+              alias("defer", $.keyword),
+              alias("#bottom_test", $.compiler_directive),
+            ),
+          ),
           field("condition", $._expression),
+          optional($._optional_extract),
           field("body", $.block),
+          optional(
+            seq(
+              alias("else", $.keyword),
+              field("else_body", $.block),
+            ),
+          ),
         ),
       ),
 
@@ -979,10 +1063,22 @@ module.exports = grammar({
           ),
           seq(
             alias("#solidify", $.compiler_directive),
-            field("base", $._factor),
-            "{",
-            commas($, seq($.identifier, "=", $._expression)),
-            "}",
+            field(
+              "base",
+              choice(
+                $.function_definition,
+                $.quick_function_definition,
+                $._factor_no_call,
+              ),
+            ),
+            choice(
+              field("arguments", $.argument_list),
+              seq(
+                "{",
+                commas($, seq($.identifier, "=", $._expression)),
+                "}",
+              ),
+            ),
           ),
         ),
       ),

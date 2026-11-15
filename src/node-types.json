@@ -3,6 +3,16 @@
     "type": "alignof_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -60,6 +70,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -85,6 +99,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -186,6 +204,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -211,6 +233,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -376,6 +402,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -421,6 +451,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -501,6 +535,16 @@
     "type": "argument",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -558,6 +602,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -583,6 +631,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -684,6 +736,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -709,6 +765,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -900,6 +960,16 @@
     "type": "array_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -957,6 +1027,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -982,6 +1056,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1083,6 +1161,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1108,6 +1190,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1356,6 +1442,16 @@
     "type": "assignment",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -1413,6 +1509,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1438,6 +1538,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1539,6 +1643,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1564,6 +1672,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1665,6 +1777,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1690,6 +1806,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1801,6 +1921,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1826,6 +1950,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -1896,6 +2024,16 @@
     "type": "binary_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -1953,6 +2091,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -1978,6 +2120,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2079,6 +2225,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -2104,6 +2254,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2205,6 +2359,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -2230,6 +2388,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2351,6 +2513,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -2376,6 +2542,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2436,6 +2606,16 @@
     "type": "binding_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -2493,6 +2673,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -2518,6 +2702,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2619,6 +2807,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -2644,6 +2836,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -2974,6 +3170,16 @@
     "type": "block",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -3031,6 +3237,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -3056,6 +3266,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -3157,6 +3371,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -3182,6 +3400,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -3439,9 +3661,42 @@
     }
   },
   {
+    "type": "capture_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "automatic_semicolon",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "case_statement",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -3499,6 +3754,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -3524,6 +3783,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -3635,6 +3898,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -3660,6 +3927,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -3765,6 +4036,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -3790,6 +4065,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -3966,6 +4245,16 @@
     "type": "cast_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -4023,6 +4312,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4048,6 +4341,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -4149,6 +4446,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4174,6 +4475,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -4285,6 +4590,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4310,6 +4619,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -4459,6 +4772,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4504,6 +4821,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -4603,6 +4924,16 @@
     "type": "compiler_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -4660,6 +4991,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4685,6 +5020,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -4786,6 +5125,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -4811,6 +5154,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -5017,6 +5364,16 @@
     "type": "const_identifier",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -5074,6 +5431,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -5099,6 +5460,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -5200,6 +5565,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -5225,6 +5594,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -5484,6 +5857,16 @@
     "type": "declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -5541,6 +5924,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -5566,6 +5953,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -5667,6 +6058,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -5692,6 +6087,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -5857,6 +6256,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -5902,6 +6305,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -6023,6 +6430,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -6048,6 +6459,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -6120,6 +6535,16 @@
     "type": "defer_statement",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -6177,6 +6602,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -6202,6 +6631,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -6303,6 +6736,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -6328,6 +6765,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -6568,6 +7009,16 @@
     "type": "distinct_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -6625,6 +7076,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -6650,6 +7105,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -6751,6 +7210,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -6776,6 +7239,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7024,6 +7491,16 @@
     "type": "dynamic_array_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -7081,6 +7558,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -7106,6 +7587,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7207,6 +7692,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -7232,6 +7721,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7518,6 +8011,16 @@
     "type": "enum_value_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -7575,6 +8078,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -7600,6 +8107,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7701,6 +8212,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -7726,6 +8241,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7851,6 +8370,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -7876,6 +8399,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -7926,6 +8453,16 @@
     "type": "error_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -7983,6 +8520,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8008,6 +8549,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8109,6 +8654,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8134,6 +8683,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8306,6 +8859,16 @@
     "type": "export_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -8363,6 +8926,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8388,6 +8955,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8489,6 +9060,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8514,6 +9089,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8615,6 +9194,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8640,6 +9223,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8751,6 +9338,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8776,6 +9367,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -8833,24 +9428,19 @@
     }
   },
   {
-    "type": "fallthrough_statement",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "keyword",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "for_statement",
+    "type": "expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -8908,6 +9498,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -8933,6 +9527,431 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
+            "named": true
+          },
+          {
+            "type": "quick_function_expression",
+            "named": true
+          },
+          {
+            "type": "selector",
+            "named": true
+          },
+          {
+            "type": "sizeof_expression",
+            "named": true
+          },
+          {
+            "type": "string_literal",
+            "named": true
+          },
+          {
+            "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "unary_selector",
+            "named": true
+          },
+          {
+            "type": "untyped_array_literal",
+            "named": true
+          },
+          {
+            "type": "untyped_struct_literal",
+            "named": true
+          },
+          {
+            "type": "{",
+            "named": false
+          },
+          {
+            "type": "}",
+            "named": false
+          }
+        ]
+      },
+      "code": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "(",
+            "named": false
+          },
+          {
+            "type": ")",
+            "named": false
+          },
+          {
+            "type": ",",
+            "named": false
+          },
+          {
+            "type": "=",
+            "named": false
+          },
+          {
+            "type": "alignof_expression",
+            "named": true
+          },
+          {
+            "type": "argument_list",
+            "named": true
+          },
+          {
+            "type": "automatic_semicolon",
+            "named": true
+          },
+          {
+            "type": "binary_expression",
+            "named": true
+          },
+          {
+            "type": "bool_literal",
+            "named": true
+          },
+          {
+            "type": "cast_expression",
+            "named": true
+          },
+          {
+            "type": "char_literal",
+            "named": true
+          },
+          {
+            "type": "compiler_directive",
+            "named": true
+          },
+          {
+            "type": "float_literal",
+            "named": true
+          },
+          {
+            "type": "function_definition",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "int_literal",
+            "named": true
+          },
+          {
+            "type": "method_call",
+            "named": true
+          },
+          {
+            "type": "operator",
+            "named": true
+          },
+          {
+            "type": "polymorphic_variable",
+            "named": true
+          },
+          {
+            "type": "proc_call",
+            "named": true
+          },
+          {
+            "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
+            "named": true
+          },
+          {
+            "type": "quick_function_expression",
+            "named": true
+          },
+          {
+            "type": "selector",
+            "named": true
+          },
+          {
+            "type": "sizeof_expression",
+            "named": true
+          },
+          {
+            "type": "string_literal",
+            "named": true
+          },
+          {
+            "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "unary_selector",
+            "named": true
+          },
+          {
+            "type": "untyped_array_literal",
+            "named": true
+          },
+          {
+            "type": "untyped_struct_literal",
+            "named": true
+          },
+          {
+            "type": "{",
+            "named": false
+          },
+          {
+            "type": "}",
+            "named": false
+          }
+        ]
+      },
+      "name": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "method_call",
+            "named": true
+          }
+        ]
+      },
+      "subscript": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "subscript",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "alignof_expression",
+          "named": true
+        },
+        {
+          "type": "argument_list",
+          "named": true
+        },
+        {
+          "type": "automatic_semicolon",
+          "named": true
+        },
+        {
+          "type": "binary_expression",
+          "named": true
+        },
+        {
+          "type": "bool_literal",
+          "named": true
+        },
+        {
+          "type": "cast_expression",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "compiler_directive",
+          "named": true
+        },
+        {
+          "type": "float_literal",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "int_literal",
+          "named": true
+        },
+        {
+          "type": "method_call",
+          "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
+        },
+        {
+          "type": "polymorphic_variable",
+          "named": true
+        },
+        {
+          "type": "proc_call",
+          "named": true
+        },
+        {
+          "type": "proc_macro_body",
+          "named": true
+        },
+        {
+          "type": "quick_function_expression",
+          "named": true
+        },
+        {
+          "type": "selector",
+          "named": true
+        },
+        {
+          "type": "sizeof_expression",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "unary_selector",
+          "named": true
+        },
+        {
+          "type": "untyped_array_literal",
+          "named": true
+        },
+        {
+          "type": "untyped_struct_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fallthrough_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "for_statement",
+    "named": true,
+    "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
+      "base": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "(",
+            "named": false
+          },
+          {
+            "type": ")",
+            "named": false
+          },
+          {
+            "type": ",",
+            "named": false
+          },
+          {
+            "type": "=",
+            "named": false
+          },
+          {
+            "type": "alignof_expression",
+            "named": true
+          },
+          {
+            "type": "argument_list",
+            "named": true
+          },
+          {
+            "type": "automatic_semicolon",
+            "named": true
+          },
+          {
+            "type": "binary_expression",
+            "named": true
+          },
+          {
+            "type": "bool_literal",
+            "named": true
+          },
+          {
+            "type": "cast_expression",
+            "named": true
+          },
+          {
+            "type": "char_literal",
+            "named": true
+          },
+          {
+            "type": "compiler_directive",
+            "named": true
+          },
+          {
+            "type": "float_literal",
+            "named": true
+          },
+          {
+            "type": "function_definition",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "int_literal",
+            "named": true
+          },
+          {
+            "type": "method_call",
+            "named": true
+          },
+          {
+            "type": "operator",
+            "named": true
+          },
+          {
+            "type": "polymorphic_variable",
+            "named": true
+          },
+          {
+            "type": "proc_call",
+            "named": true
+          },
+          {
+            "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9044,6 +10063,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9069,6 +10092,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9170,6 +10197,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9195,6 +10226,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9289,6 +10324,16 @@
     "type": "foreign_block_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -9346,6 +10391,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9371,6 +10420,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9472,6 +10525,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9497,6 +10554,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9598,6 +10659,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9623,6 +10688,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9767,6 +10836,16 @@
     "type": "function_body",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -9824,6 +10903,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9849,6 +10932,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -9950,6 +11037,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -9975,6 +11066,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10234,6 +11329,16 @@
     "type": "function_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -10291,6 +11396,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -10316,6 +11425,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10417,6 +11530,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -10442,6 +11559,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10543,6 +11664,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -10568,6 +11693,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10669,6 +11798,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -10694,6 +11827,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10795,6 +11932,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -10820,6 +11961,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -10903,7 +12048,18 @@
   {
     "type": "function_header",
     "named": true,
-    "fields": {},
+    "fields": {
+      "captures": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "capture_list",
+            "named": true
+          }
+        ]
+      }
+    },
     "children": {
       "multiple": true,
       "required": true,
@@ -10921,11 +12077,19 @@
           "named": true
         },
         {
+          "type": "keyword",
+          "named": true
+        },
+        {
           "type": "parameter_list",
           "named": true
         },
         {
           "type": "return_type",
+          "named": true
+        },
+        {
+          "type": "where_clause",
           "named": true
         }
       ]
@@ -10935,6 +12099,16 @@
     "type": "global_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -10992,6 +12166,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11017,6 +12195,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -11118,6 +12300,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11143,6 +12329,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -11312,6 +12502,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11357,6 +12551,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -11610,6 +12808,16 @@
     "type": "if_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -11667,6 +12875,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11692,6 +12904,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -11793,6 +13009,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11818,6 +13038,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -11919,6 +13143,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -11944,6 +13172,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12092,6 +13324,16 @@
     "type": "if_statement",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -12149,6 +13391,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12174,6 +13420,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12275,6 +13525,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12300,6 +13554,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12401,6 +13659,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12426,6 +13688,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12587,6 +13853,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12620,6 +13890,10 @@
           },
           {
             "type": "procedural_if_directive",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12685,6 +13959,10 @@
         "required": false,
         "types": [
           {
+            "type": "identifier",
+            "named": true
+          },
+          {
             "type": "method_call",
             "named": true
           }
@@ -12716,6 +13994,10 @@
         {
           "type": "keyword",
           "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
         }
       ]
     }
@@ -12724,6 +14006,16 @@
     "type": "init_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -12781,6 +14073,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12806,6 +14102,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -12907,6 +14207,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -12932,6 +14236,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13150,6 +14458,16 @@
     "type": "interface_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -13207,6 +14525,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13232,6 +14554,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13333,6 +14659,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13358,6 +14688,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13479,6 +14813,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13504,6 +14842,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13649,6 +14991,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13694,6 +15040,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13764,6 +15114,16 @@
     "type": "interface_sentinel",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -13821,6 +15181,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13846,6 +15210,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -13947,6 +15315,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -13972,6 +15344,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14141,6 +15517,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14186,6 +15566,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14266,6 +15650,16 @@
     "type": "js_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -14323,6 +15717,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14348,6 +15746,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14449,6 +15851,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14474,6 +15880,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14575,6 +15985,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14600,6 +16014,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14772,6 +16190,16 @@
     "type": "load_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -14829,6 +16257,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14854,6 +16286,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -14955,6 +16391,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -14980,6 +16420,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -15182,6 +16626,16 @@
     "type": "match_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -15239,6 +16693,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -15264,6 +16722,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -15365,6 +16827,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -15390,6 +16856,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -15491,6 +16961,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -15516,6 +16990,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -15651,6 +17129,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -15696,6 +17178,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -15924,6 +17410,16 @@
     "type": "match_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -15981,6 +17477,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -16006,6 +17506,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -16107,6 +17611,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -16132,6 +17640,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -16233,6 +17745,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -16258,6 +17774,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -16527,6 +18047,16 @@
     "type": "multi_pointer_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -16584,6 +18114,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -16609,6 +18143,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -16710,6 +18248,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -16735,6 +18277,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -16980,9 +18526,45 @@
     }
   },
   {
+    "type": "namespace_directive",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "expression",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "compiler_directive",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "object_block_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -17040,6 +18622,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17065,6 +18651,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17166,6 +18756,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17191,6 +18785,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17292,6 +18890,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17317,6 +18919,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17465,6 +19071,16 @@
     "type": "operator_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -17522,6 +19138,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17547,6 +19167,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17648,6 +19272,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17673,6 +19301,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17804,6 +19436,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17829,6 +19465,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -17903,6 +19543,16 @@
     "type": "optional_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -17960,6 +19610,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -17985,6 +19639,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -18086,6 +19744,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -18111,6 +19773,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -18359,6 +20025,16 @@
     "type": "overload_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -18416,6 +20092,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -18441,6 +20121,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -18542,6 +20226,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -18567,6 +20255,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -18668,6 +20360,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -18693,6 +20389,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -18979,6 +20679,16 @@
     "type": "parameter",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "baked": {
         "multiple": false,
         "required": false,
@@ -19046,6 +20756,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19071,6 +20785,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -19172,6 +20890,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19197,6 +20919,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -19372,6 +21098,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19417,6 +21147,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -19538,6 +21272,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19563,6 +21301,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -19657,6 +21399,16 @@
     "type": "pointer_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -19714,6 +21466,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19739,6 +21495,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -19840,6 +21600,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -19865,6 +21629,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -20151,6 +21919,16 @@
     "type": "proc_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -20208,6 +21986,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -20233,6 +22015,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -20334,6 +22120,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -20359,6 +22149,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -20524,6 +22318,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -20569,6 +22367,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -20714,6 +22516,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -20759,6 +22565,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -20849,6 +22659,16 @@
     "type": "procedural_if_directive",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -20906,6 +22726,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -20931,6 +22755,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21032,6 +22860,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21057,6 +22889,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21158,6 +22994,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21183,6 +23023,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21438,6 +23282,10 @@
         {
           "type": "compiler_directive",
           "named": true
+        },
+        {
+          "type": "namespace_directive",
+          "named": true
         }
       ]
     }
@@ -21446,6 +23294,16 @@
     "type": "quick_function_definition",
     "named": true,
     "fields": {
+      "captures": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "capture_list",
+            "named": true
+          }
+        ]
+      },
       "parameter": {
         "multiple": false,
         "required": false,
@@ -21466,11 +23324,19 @@
           "named": true
         },
         {
+          "type": "compiler_directive",
+          "named": true
+        },
+        {
           "type": "function_body",
           "named": true
         },
         {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "keyword",
           "named": true
         },
         {
@@ -21484,6 +23350,16 @@
     "type": "quick_function_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -21541,6 +23417,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21566,6 +23446,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21667,6 +23551,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21692,6 +23580,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21733,6 +23625,16 @@
           {
             "type": "}",
             "named": false
+          }
+        ]
+      },
+      "captures": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "capture_list",
+            "named": true
           }
         ]
       },
@@ -21793,6 +23695,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21818,6 +23724,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -21902,7 +23812,15 @@
           "named": true
         },
         {
+          "type": "compiler_directive",
+          "named": true
+        },
+        {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "keyword",
           "named": true
         }
       ]
@@ -21912,6 +23830,16 @@
     "type": "return_statement",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -21969,6 +23897,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -21994,6 +23926,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -22095,6 +24031,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -22120,6 +24060,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -22296,6 +24240,16 @@
     "type": "return_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -22353,6 +24307,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -22378,6 +24336,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -22479,6 +24441,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -22504,6 +24470,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -22831,6 +24801,16 @@
     "type": "sizeof_expression",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -22888,6 +24868,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -22913,6 +24897,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -23014,6 +25002,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -23039,6 +25031,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -23204,6 +25200,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -23249,6 +25249,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -23329,6 +25333,16 @@
     "type": "slice_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -23386,6 +25400,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -23411,6 +25429,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -23512,6 +25534,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -23537,6 +25563,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -23884,6 +25914,16 @@
     "type": "struct_field_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -23941,6 +25981,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -23966,6 +26010,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24067,6 +26115,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -24092,6 +26144,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24257,6 +26313,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -24302,6 +26362,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24423,6 +26487,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -24448,6 +26516,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24558,6 +26630,10 @@
         {
           "type": "struct_field_declaration",
           "named": true
+        },
+        {
+          "type": "where_clause",
+          "named": true
         }
       ]
     }
@@ -24566,6 +26642,16 @@
     "type": "subscript",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -24623,6 +26709,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -24648,6 +26738,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24749,6 +26843,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -24774,6 +26872,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -24946,6 +27048,16 @@
     "type": "switch_statement",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -25003,6 +27115,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25028,6 +27144,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25139,6 +27259,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25164,6 +27288,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25305,6 +27433,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25338,6 +27470,10 @@
           },
           {
             "type": "procedural_if_directive",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25475,6 +27611,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25500,6 +27640,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25564,6 +27708,16 @@
     "type": "tag",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -25621,6 +27775,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25646,6 +27804,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25747,6 +27909,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -25772,6 +27938,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -25944,6 +28114,16 @@
     "type": "typeof_type",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -26001,6 +28181,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26026,6 +28210,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -26127,6 +28315,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26152,6 +28344,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -26339,6 +28535,16 @@
     "type": "union_field_declaration",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -26396,6 +28602,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26421,6 +28631,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -26522,6 +28736,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26547,6 +28765,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -26726,6 +28948,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26771,6 +28997,10 @@
           },
           {
             "type": "proc_type",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -26885,6 +29115,10 @@
         {
           "type": "union_field_declaration",
           "named": true
+        },
+        {
+          "type": "where_clause",
+          "named": true
         }
       ]
     }
@@ -26893,6 +29127,16 @@
     "type": "untyped_array_literal",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -26950,6 +29194,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -26975,6 +29223,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -27076,6 +29328,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -27101,6 +29357,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -27273,6 +29533,16 @@
     "type": "untyped_struct_literal",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -27330,6 +29600,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -27355,6 +29629,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -27456,6 +29734,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -27481,6 +29763,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -27696,9 +29982,19 @@
     }
   },
   {
-    "type": "while_statement",
+    "type": "where_clause",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
       "base": {
         "multiple": true,
         "required": false,
@@ -27756,6 +30052,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -27781,6 +30081,420 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
+            "named": true
+          },
+          {
+            "type": "quick_function_expression",
+            "named": true
+          },
+          {
+            "type": "selector",
+            "named": true
+          },
+          {
+            "type": "sizeof_expression",
+            "named": true
+          },
+          {
+            "type": "string_literal",
+            "named": true
+          },
+          {
+            "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "unary_selector",
+            "named": true
+          },
+          {
+            "type": "untyped_array_literal",
+            "named": true
+          },
+          {
+            "type": "untyped_struct_literal",
+            "named": true
+          },
+          {
+            "type": "{",
+            "named": false
+          },
+          {
+            "type": "}",
+            "named": false
+          }
+        ]
+      },
+      "code": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "(",
+            "named": false
+          },
+          {
+            "type": ")",
+            "named": false
+          },
+          {
+            "type": ",",
+            "named": false
+          },
+          {
+            "type": "=",
+            "named": false
+          },
+          {
+            "type": "alignof_expression",
+            "named": true
+          },
+          {
+            "type": "argument_list",
+            "named": true
+          },
+          {
+            "type": "automatic_semicolon",
+            "named": true
+          },
+          {
+            "type": "binary_expression",
+            "named": true
+          },
+          {
+            "type": "bool_literal",
+            "named": true
+          },
+          {
+            "type": "cast_expression",
+            "named": true
+          },
+          {
+            "type": "char_literal",
+            "named": true
+          },
+          {
+            "type": "compiler_directive",
+            "named": true
+          },
+          {
+            "type": "float_literal",
+            "named": true
+          },
+          {
+            "type": "function_definition",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "int_literal",
+            "named": true
+          },
+          {
+            "type": "method_call",
+            "named": true
+          },
+          {
+            "type": "operator",
+            "named": true
+          },
+          {
+            "type": "polymorphic_variable",
+            "named": true
+          },
+          {
+            "type": "proc_call",
+            "named": true
+          },
+          {
+            "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
+            "named": true
+          },
+          {
+            "type": "quick_function_expression",
+            "named": true
+          },
+          {
+            "type": "selector",
+            "named": true
+          },
+          {
+            "type": "sizeof_expression",
+            "named": true
+          },
+          {
+            "type": "string_literal",
+            "named": true
+          },
+          {
+            "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "unary_selector",
+            "named": true
+          },
+          {
+            "type": "untyped_array_literal",
+            "named": true
+          },
+          {
+            "type": "untyped_struct_literal",
+            "named": true
+          },
+          {
+            "type": "{",
+            "named": false
+          },
+          {
+            "type": "}",
+            "named": false
+          }
+        ]
+      },
+      "name": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "method_call",
+            "named": true
+          }
+        ]
+      },
+      "subscript": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "subscript",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "alignof_expression",
+          "named": true
+        },
+        {
+          "type": "argument_list",
+          "named": true
+        },
+        {
+          "type": "automatic_semicolon",
+          "named": true
+        },
+        {
+          "type": "binary_expression",
+          "named": true
+        },
+        {
+          "type": "bool_literal",
+          "named": true
+        },
+        {
+          "type": "cast_expression",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "compiler_directive",
+          "named": true
+        },
+        {
+          "type": "float_literal",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "int_literal",
+          "named": true
+        },
+        {
+          "type": "keyword",
+          "named": true
+        },
+        {
+          "type": "method_call",
+          "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
+        },
+        {
+          "type": "polymorphic_variable",
+          "named": true
+        },
+        {
+          "type": "proc_call",
+          "named": true
+        },
+        {
+          "type": "proc_macro_body",
+          "named": true
+        },
+        {
+          "type": "quick_function_expression",
+          "named": true
+        },
+        {
+          "type": "selector",
+          "named": true
+        },
+        {
+          "type": "sizeof_expression",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "unary_selector",
+          "named": true
+        },
+        {
+          "type": "untyped_array_literal",
+          "named": true
+        },
+        {
+          "type": "untyped_struct_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "while_statement",
+    "named": true,
+    "fields": {
+      "arguments": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "argument_list",
+            "named": true
+          }
+        ]
+      },
+      "base": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "(",
+            "named": false
+          },
+          {
+            "type": ")",
+            "named": false
+          },
+          {
+            "type": ",",
+            "named": false
+          },
+          {
+            "type": "=",
+            "named": false
+          },
+          {
+            "type": "alignof_expression",
+            "named": true
+          },
+          {
+            "type": "argument_list",
+            "named": true
+          },
+          {
+            "type": "automatic_semicolon",
+            "named": true
+          },
+          {
+            "type": "binary_expression",
+            "named": true
+          },
+          {
+            "type": "bool_literal",
+            "named": true
+          },
+          {
+            "type": "cast_expression",
+            "named": true
+          },
+          {
+            "type": "char_literal",
+            "named": true
+          },
+          {
+            "type": "compiler_directive",
+            "named": true
+          },
+          {
+            "type": "float_literal",
+            "named": true
+          },
+          {
+            "type": "function_definition",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "int_literal",
+            "named": true
+          },
+          {
+            "type": "method_call",
+            "named": true
+          },
+          {
+            "type": "operator",
+            "named": true
+          },
+          {
+            "type": "polymorphic_variable",
+            "named": true
+          },
+          {
+            "type": "proc_call",
+            "named": true
+          },
+          {
+            "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -27892,6 +30606,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -27917,6 +30635,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -28018,6 +30740,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -28043,6 +30769,10 @@
           },
           {
             "type": "proc_macro_body",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -28084,6 +30814,16 @@
           {
             "type": "}",
             "named": false
+          }
+        ]
+      },
+      "else_body": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "block",
+            "named": true
           }
         ]
       },
@@ -28184,6 +30924,10 @@
             "named": true
           },
           {
+            "type": "function_definition",
+            "named": true
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -28217,6 +30961,10 @@
           },
           {
             "type": "procedural_if_directive",
+            "named": true
+          },
+          {
+            "type": "quick_function_definition",
             "named": true
           },
           {
@@ -28282,6 +31030,10 @@
         "required": false,
         "types": [
           {
+            "type": "identifier",
+            "named": true
+          },
+          {
             "type": "method_call",
             "named": true
           }
@@ -28307,7 +31059,15 @@
           "named": true
         },
         {
+          "type": "compiler_directive",
+          "named": true
+        },
+        {
           "type": "keyword",
+          "named": true
+        },
+        {
+          "type": "operator",
           "named": true
         }
       ]
@@ -28484,6 +31244,10 @@
   },
   {
     "type": "load_path",
+    "named": false
+  },
+  {
+    "type": "load_recursive",
     "named": false
   },
   {
