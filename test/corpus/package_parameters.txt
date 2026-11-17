@@ -1,0 +1,92 @@
+==================
+package parameter definition and provider
+==================
+
+package foo
+
+#package_parameters(
+    float_type: type_expr,
+    event_hook: (Event) -> void = () {},
+    tag: i32 = 11,
+) {
+    Event :: union {
+        None: void
+    }
+}
+
+#package_parameters foo(
+    float_type = f64,
+    event_hook = hook,
+)
+
+#package_parameters graphics.draw(
+    tag = 4,
+)
+
+---
+
+(source_file
+  (package_clause
+    (keyword)
+    name: (identifier_list
+      (identifier)))
+  (package_parameters_directive
+    (compiler_directive)
+    parameters: (package_parameter_list
+      (package_parameter
+        name: (identifier)
+        type: (type_identifier))
+      (package_parameter
+        name: (identifier)
+        type: (proc_type
+          parameter_type: (identifier)
+          return_type: (type_identifier))
+        (operator)
+        value: (function_definition
+          (function_header
+            (parameter_list))
+          (function_body
+            (block))))
+      (package_parameter
+        name: (identifier)
+        type: (type_identifier)
+        (operator)
+        value: (int_literal)))
+    (binding_declaration
+      name: (const_identifier
+        (identifier))
+      (operator)
+      value: (union_type
+        (keyword)
+        (union_field_declaration
+          name: (identifier)
+          (operator)
+          type: (type_identifier))
+        (automatic_semicolon)))
+    (automatic_semicolon))
+  (automatic_semicolon)
+  (package_parameters_directive
+    (compiler_directive)
+    package_name: (identifier_list
+      (identifier))
+    arguments: (package_parameter_arguments
+      (package_parameter_argument
+        name: (identifier)
+        (operator)
+        value: (identifier))
+      (package_parameter_argument
+        name: (identifier)
+        (operator)
+        value: (identifier))))
+  (automatic_semicolon)
+  (package_parameters_directive
+    (compiler_directive)
+    package_name: (identifier_list
+      (identifier)
+      (identifier))
+    arguments: (package_parameter_arguments
+      (package_parameter_argument
+        name: (identifier)
+        (operator)
+        value: (int_literal))))
+  (automatic_semicolon))

@@ -1,0 +1,439 @@
+==================
+while optional extract
+==================
+
+main :: () {
+    while Iterator.next(it) as entry {
+        println(entry)
+    }
+    while c() as &v {
+        println(v)
+    } else {
+        println("never")
+    }
+    while #bottom_test i < 3 {
+        i += 1
+    }
+    while defer i < 3 {
+        i += 1
+    }
+}
+
+---
+
+(source_file
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list))
+      (function_body
+        (block
+          (while_statement
+            (keyword)
+            condition: (identifier)
+            condition: (selector)
+            condition: (selector)
+            condition: (proc_call
+              (argument
+                (identifier)))
+            (keyword)
+            name: (identifier)
+            body: (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (identifier)))
+                (automatic_semicolon))))
+          (automatic_semicolon)
+          (while_statement
+            (keyword)
+            condition: (identifier)
+            condition: (proc_call)
+            (keyword)
+            (operator)
+            name: (identifier)
+            body: (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (identifier)))
+                (automatic_semicolon)))
+            (keyword)
+            else_body: (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (string_literal)))
+                (automatic_semicolon))))
+          (automatic_semicolon)
+          (while_statement
+            (keyword)
+            (compiler_directive)
+            condition: (binary_expression
+              left: (identifier)
+              operator: (operator)
+              right: (int_literal))
+            body: (block
+              (block
+                (assignment
+                  lvalue: (identifier)
+                  (operator)
+                  rvalue: (int_literal))
+                (automatic_semicolon))))
+          (automatic_semicolon)
+          (while_statement
+            (keyword)
+            (keyword)
+            condition: (binary_expression
+              left: (identifier)
+              operator: (operator)
+              right: (int_literal))
+            body: (block
+              (block
+                (assignment
+                  lvalue: (identifier)
+                  (operator)
+                  rvalue: (int_literal))
+                (automatic_semicolon))))
+          (automatic_semicolon)))))
+  (automatic_semicolon))
+
+==================
+if optional extract
+==================
+
+main :: () {
+    if ready as value {
+        println(value)
+    } elseif slot as &ptr {
+        ptr.n += 1
+    }
+}
+
+---
+
+(source_file
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list))
+      (function_body
+        (block
+          (if_statement
+            (keyword)
+            condition: (identifier)
+            (keyword)
+            name: (identifier)
+            if_true: (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (identifier)))
+                (automatic_semicolon)))
+            (keyword)
+            condition: (identifier)
+            (keyword)
+            (operator)
+            name: (identifier)
+            (block
+              (block
+                (assignment
+                  lvalue: (identifier)
+                  lvalue: (selector)
+                  lvalue: (selector)
+                  (operator)
+                  rvalue: (int_literal))
+                (automatic_semicolon))))
+          (automatic_semicolon)))))
+  (automatic_semicolon))
+
+==================
+provide namespace and solidify
+==================
+
+#object "lib.wasm" {
+    #provide {
+        #namespace core.libc
+        int_fn :: #solidify overloaded(i32)
+        named :: #solidify overloaded(z = range)
+        kept :: #solidify mul { T = i32, N = 3 }
+        made :: #solidify (n: i32) -> i32 { return n } { T = i32 }
+    }
+}
+
+---
+
+(source_file
+  (object_block_declaration
+    (compiler_directive)
+    filename: (string_literal)
+    (provide_directive
+      (compiler_directive)
+      (namespace_directive
+        (compiler_directive)
+        name: (expression
+          (identifier)
+          (selector)
+          (selector)))
+      (automatic_semicolon)
+      (binding_declaration
+        name: (const_identifier
+          (identifier))
+        (operator)
+        value: (compiler_directive)
+        base: (identifier)
+        arguments: (argument_list
+          (argument
+            (identifier))))
+      (automatic_semicolon)
+      (binding_declaration
+        name: (const_identifier
+          (identifier))
+        (operator)
+        value: (compiler_directive)
+        base: (identifier)
+        arguments: (argument_list
+          (argument
+            (identifier)
+            (identifier))))
+      (automatic_semicolon)
+      (binding_declaration
+        name: (const_identifier
+          (identifier))
+        (operator)
+        value: (compiler_directive)
+        base: (identifier)
+        value: (identifier)
+        value: (identifier)
+        value: (identifier)
+        value: (int_literal)
+        value: (automatic_semicolon))
+      (automatic_semicolon)
+      (binding_declaration
+        name: (const_identifier
+          (identifier))
+        (operator)
+        value: (compiler_directive)
+        base: (function_definition
+          (function_header
+            (parameter_list
+              parameter: (parameter
+                (identifier)
+                type: (type_identifier)))
+            (return_type
+              (type_identifier)))
+          (function_body
+            (block
+              (return_statement
+                (keyword)
+                (identifier))
+              (automatic_semicolon))))
+        value: (identifier)
+        value: (identifier)
+        value: (automatic_semicolon))
+      (automatic_semicolon))
+    (automatic_semicolon))
+  (automatic_semicolon))
+
+==================
+deprecated load forms stay
+==================
+
+#load_recursive "core"
+#load_all "legacy"
+#load_all_recursive "legacy"
+old :: () -> #auto ---
+
+---
+
+(source_file
+  (load_directive
+    (string_literal))
+  (automatic_semicolon)
+  (load_directive
+    (string_literal))
+  (automatic_semicolon)
+  (load_directive
+    (string_literal))
+  (automatic_semicolon)
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list)
+        (compiler_directive))
+      (function_body)))
+  (automatic_semicolon))
+
+==================
+where captures and poly constraints
+==================
+
+take :: (x: $T/Iterable) -> T
+where CanAdd(T), N > 0 {
+    return x
+}
+boxed :: (x: $T/{Eq, Ord}) -> T {
+    return x
+}
+closure :: () use #stack_alloc (&value) -> i32 {
+    return value
+}
+quick :: (x, y) use (z) => x + y + z
+Foo :: struct (T: type_expr) where CanAdd(T) {
+    value: T
+}
+
+---
+
+(source_file
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list
+          parameter: (parameter
+            (identifier)
+            type: (polymorphic_variable)
+            type: (identifier)))
+        (return_type
+          (identifier))
+        (where_clause
+          (automatic_semicolon)
+          (keyword)
+          (identifier)
+          (proc_call
+            (argument
+              (identifier)))
+          (binary_expression
+            left: (identifier)
+            operator: (operator)
+            right: (int_literal))))
+      (function_body
+        (block
+          (return_statement
+            (keyword)
+            (identifier))
+          (automatic_semicolon)))))
+  (automatic_semicolon)
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list
+          parameter: (parameter
+            (identifier)
+            type: (polymorphic_variable)
+            type: (identifier)
+            type: (identifier)
+            type: (automatic_semicolon)))
+        (return_type
+          (identifier)))
+      (function_body
+        (block
+          (return_statement
+            (keyword)
+            (identifier))
+          (automatic_semicolon)))))
+  (automatic_semicolon)
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (function_definition
+      (function_header
+        (parameter_list)
+        (keyword)
+        (compiler_directive)
+        captures: (capture_list
+          (operator)
+          (identifier))
+        (return_type
+          (type_identifier)))
+      (function_body
+        (block
+          (return_statement
+            (keyword)
+            (identifier))
+          (automatic_semicolon)))))
+  (automatic_semicolon)
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (quick_function_expression
+      (identifier)
+      (identifier)
+      (keyword)
+      captures: (capture_list
+        (identifier))
+      body: (binary_expression
+        left: (binary_expression
+          left: (identifier)
+          operator: (operator)
+          right: (identifier))
+        operator: (operator)
+        right: (identifier))))
+  (automatic_semicolon)
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (struct_type
+      (keyword)
+      parameters: (parameter_list
+        parameter: (parameter
+          (identifier)
+          type: (type_identifier)))
+      (where_clause
+        (keyword)
+        (identifier)
+        (proc_call
+          (argument
+            (identifier))))
+      (struct_field_declaration
+        (identifier)
+        (operator)
+        type: (identifier))
+      (automatic_semicolon)))
+  (automatic_semicolon))
+
+==================
+enum trailing semicolon optional
+==================
+
+Color :: enum { Red; Green; Blue }
+
+---
+
+(source_file
+  (binding_declaration
+    name: (const_identifier
+      (identifier))
+    (operator)
+    value: (enum_type
+      (keyword)
+      (enum_value_declaration
+        name: (identifier))
+      (enum_value_declaration
+        name: (identifier))
+      (enum_value_declaration
+        name: (identifier))
+      (automatic_semicolon)))
+  (automatic_semicolon))

@@ -165,6 +165,7 @@ module.exports = grammar({
         $.init_declaration,
         $.foreign_block_declaration,
         $.object_block_declaration,
+        $.package_parameters_directive,
       ),
 
     load_directive: ($) =>
@@ -474,6 +475,56 @@ module.exports = grammar({
         "{",
         body($, choice($._top, $.provide_directive)),
         "}",
+      ),
+
+    // Definition: #package_parameters(name: Type = value) { immediate }
+    // Provider:   #package_parameters package.name(name = value)
+    package_parameters_directive: ($) =>
+      seq(
+        alias("#package_parameters", $.compiler_directive),
+        choice(
+          seq(
+            field("parameters", $.package_parameter_list),
+            optional(seq("{", body($, $._top), "}")),
+          ),
+          seq(
+            field("package_name", $.identifier_list),
+            field("arguments", $.package_parameter_arguments),
+          ),
+        ),
+      ),
+
+    package_parameter_list: ($) =>
+      seq("(", commas($, $.package_parameter), ")"),
+
+    package_parameter: ($) =>
+      seq(
+        field("name", $.identifier),
+        ":",
+        field("type", $._type),
+        optional(
+          seq(
+            alias("=", $.operator),
+            field("value", $._package_parameter_value),
+          ),
+        ),
+      ),
+
+    package_parameter_arguments: ($) =>
+      seq("(", commas($, $.package_parameter_argument), ")"),
+
+    package_parameter_argument: ($) =>
+      seq(
+        field("name", $.identifier),
+        alias("=", $.operator),
+        field("value", $._package_parameter_value),
+      ),
+
+    _package_parameter_value: ($) =>
+      choice(
+        $._expression,
+        $.function_definition,
+        $.quick_function_definition,
       ),
 
     provide_directive: ($) =>
