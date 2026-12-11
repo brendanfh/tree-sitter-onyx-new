@@ -804,7 +804,7 @@ module.exports = grammar({
     function_definition: ($) =>
       prec(
         2,
-        seq($.function_header, alias($.block, $.function_body)),
+        seq($.function_header, $._function_body),
       ),
 
     _quick_params: ($) =>
@@ -836,7 +836,7 @@ module.exports = grammar({
               $._quick_params,
               optional($._capture_clause),
               "=>",
-              alias($.block, $.function_body),
+              $._function_body,
             ),
           ),
         ),
@@ -857,8 +857,30 @@ module.exports = grammar({
     block: ($) =>
       choice(
         alias($._curly_block, $.block),
-        seq(alias("do", $.keyword), $._statement),
         "---",
+      ),
+
+    // Statements whose first token cannot be `{` or an expression. Keeps
+    // `do return 1` / `if c do break` from sharing a body with `do { ... }`.
+    _do_simple_statement: ($) =>
+      choice(
+        $.declaration,
+        $.assignment,
+        $.if_statement,
+        $.break_statement,
+        $.continue_statement,
+        $.fallthrough_statement,
+        $.return_statement,
+        $.binding_declaration,
+        $._expr,
+      ),
+
+    _control_body: ($) => choice($.block, $.do_expression),
+
+    _function_body: ($) =>
+      choice(
+        alias($.block, $.function_body),
+        $.do_expression,
       ),
 
     _statement: ($) =>
@@ -917,9 +939,10 @@ module.exports = grammar({
         ),
       ),
 
-    break_statement: ($) => repeat1(alias("break", $.keyword)),
-    continue_statement: ($) => repeat1(alias("continue", $.keyword)),
-    fallthrough_statement: ($) => repeat1(alias("fallthrough", $.keyword)),
+    break_statement: ($) => prec.right(repeat1(alias("break", $.keyword))),
+    continue_statement: ($) => prec.right(repeat1(alias("continue", $.keyword))),
+    fallthrough_statement: ($) =>
+      prec.right(repeat1(alias("fallthrough", $.keyword))),
 
     _optional_extract: ($) =>
       seq(
@@ -935,19 +958,19 @@ module.exports = grammar({
           optional(seq(field("initializer", $._statement), $._semi)),
           field("condition", $._expression),
           optional($._optional_extract),
-          field("if_true", $.block),
+          field("if_true", $._control_body),
           repeat(
             seq(
               alias("elseif", $.keyword),
               field("condition", $._expression),
               optional($._optional_extract),
-              $.block,
+              $._control_body,
             ),
           ),
           optional(
             seq(
               alias("else", $.keyword),
-              field("if_false", $.block),
+              field("if_false", $._control_body),
             ),
           ),
         ),
@@ -966,11 +989,11 @@ module.exports = grammar({
           ),
           field("condition", $._expression),
           optional($._optional_extract),
-          field("body", $.block),
+          field("body", $._control_body),
           optional(
             seq(
               alias("else", $.keyword),
-              field("else_body", $.block),
+              field("else_body", $._control_body),
             ),
           ),
         ),
@@ -989,7 +1012,7 @@ module.exports = grammar({
             ),
           ),
           field("iter", $._expression),
-          field("body", $.block),
+          field("body", $._control_body),
         ),
       ),
     switch_statement: ($) =>
@@ -998,7 +1021,7 @@ module.exports = grammar({
           alias("switch", $.keyword),
           optional(seq(field("initializer", $._statement), $._semi)),
           field("value", $._expression),
-          field("body", $.block),
+          field("body", $._control_body),
         ),
       ),
     case_statement: ($) =>
@@ -1016,7 +1039,7 @@ module.exports = grammar({
           ),
           choice(
             field("expr", seq("=>", $._expression)),
-            field("body", $.block),
+            field("body", $._control_body),
           ),
         ),
       ),
@@ -1026,7 +1049,23 @@ module.exports = grammar({
 
     _expression_list: ($) => prec.left(list1($._comma, $._expression)),
 
-    _expression: ($) => prec.right(1, choice($._factor, $.binary_expression)),
+    // `if` wraps a finished operator expression. It is not another precedence
+    // level inside `binary_expression`, which is what blew the state limit.
+    _expression: ($) => choice($.if_expression, $._expr),
+
+    if_expression: ($) =>
+      prec.right(
+        2,
+        seq(
+          field("true_expr", $._expr),
+          alias("if", $.keyword),
+          field("condition", $._expression),
+          alias("else", $.keyword),
+          field("false_expr", $._expression),
+        ),
+      ),
+
+    _expr: ($) => prec.right(1, choice($._factor, $.binary_expression)),
 
     _factor_infix: ($) =>
       prec(
@@ -1046,6 +1085,7 @@ module.exports = grammar({
           $.alignof_expression,
           $.cast_expression,
           $.switch_statement,
+          $.do_expression,
           $._directive_expression,
           alias(seq("$", $.identifier), $.polymorphic_variable),
           seq("(", $._expression, ")"),
@@ -1184,13 +1224,13 @@ module.exports = grammar({
       seq(".[", commas($, $._expression), "]"),
 
     do_expression: ($) =>
-      prec.left(
-        12,
+      choice(
         seq(
           alias("do", $.keyword),
           optional(seq("->", field("type", $._type))),
           field("body", alias($._curly_block, $.block)),
         ),
+        seq(alias("do", $.keyword), field("body", $._do_simple_statement)),
       ),
 
     binary_expression: ($) => {
@@ -1208,9 +1248,9 @@ module.exports = grammar({
           prec.left(
             p,
             seq(
-              field("left", $._expression),
+              field("left", $._expr),
               field("operator", alias(o, $.operator)),
-              field("right", $._expression),
+              field("right", $._expr),
             ),
           ),
         ),
