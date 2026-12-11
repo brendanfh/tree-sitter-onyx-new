@@ -437,3 +437,86 @@ Color :: enum { Red; Green; Blue }
         name: (identifier))
       (automatic_semicolon)))
   (automatic_semicolon))
+
+==================
+switch expression and statement
+==================
+
+main :: () {
+    v: Foo = switch n {
+        case 1 => .Red
+        case _ => .Blue
+    }
+    switch n {
+        case 1 {
+            break
+        }
+    }
+    if ready as value {
+        println(value)
+    }
+}
+
+---
+
+(source_file
+  (binding_declaration
+    (const_identifier
+      (identifier))
+    (operator)
+    (function_definition
+      (function_header
+        (parameter_list))
+      (function_body
+        (block
+          (declaration
+            (identifier)
+            (identifier)
+            (operator)
+            (switch_statement
+              (keyword)
+              (identifier)
+              (block
+                (block
+                  (case_statement
+                    (keyword)
+                    (int_literal)
+                    (unary_selector
+                      (identifier)))
+                  (automatic_semicolon)
+                  (case_statement
+                    (keyword)
+                    (identifier)
+                    (unary_selector
+                      (identifier)))
+                  (automatic_semicolon)))))
+          (automatic_semicolon)
+          (switch_statement
+            (keyword)
+            (identifier)
+            (block
+              (block
+                (case_statement
+                  (keyword)
+                  (int_literal)
+                  (block
+                    (block
+                      (break_statement
+                        (keyword))
+                      (automatic_semicolon))))
+                (automatic_semicolon))))
+          (automatic_semicolon)
+          (if_statement
+            (keyword)
+            (identifier)
+            (keyword)
+            (identifier)
+            (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (identifier)))
+                (automatic_semicolon))))
+          (automatic_semicolon)))))
+  (automatic_semicolon))

@@ -126,6 +126,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -257,6 +261,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -486,6 +494,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -658,6 +670,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -792,6 +808,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -920,6 +940,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -1083,6 +1107,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -1214,6 +1242,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -1412,6 +1444,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -1565,6 +1601,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -1699,6 +1739,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -1830,6 +1874,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -1974,6 +2022,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -2147,6 +2199,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -2281,6 +2337,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -2412,6 +2472,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -2566,6 +2630,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -2729,6 +2797,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -2860,6 +2932,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -3113,6 +3189,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -3293,6 +3373,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -3424,6 +3508,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -3810,6 +3898,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -3954,6 +4046,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -4092,6 +4188,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -4224,6 +4324,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -4368,6 +4472,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -4499,6 +4607,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -4643,6 +4755,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -4853,6 +4969,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -5047,6 +5167,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -5181,6 +5305,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -5309,6 +5437,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -5487,6 +5619,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -5618,6 +5754,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -5812,6 +5952,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -5980,6 +6124,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -6111,6 +6259,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -6340,6 +6492,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -6483,6 +6639,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -6658,6 +6818,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -6789,6 +6953,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -7132,6 +7300,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -7263,6 +7435,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -7461,6 +7637,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -7614,6 +7794,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -7745,6 +7929,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -7943,6 +8131,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -8134,6 +8326,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -8265,6 +8461,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -8423,6 +8623,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -8576,6 +8780,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -8710,6 +8918,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -8838,6 +9050,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -8982,6 +9198,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -9116,6 +9336,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -9247,6 +9471,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -9391,6 +9619,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -9554,6 +9786,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -9688,6 +9924,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -9816,6 +10056,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -9975,6 +10219,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -10119,6 +10367,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -10250,6 +10502,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -10447,6 +10703,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -10581,6 +10841,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -10712,6 +10976,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -10963,6 +11231,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -11094,6 +11366,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -11456,6 +11732,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -11587,6 +11867,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -11724,6 +12008,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -11858,6 +12146,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -11989,6 +12281,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -12226,6 +12522,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -12357,6 +12657,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -12590,6 +12894,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -12745,6 +13053,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -12935,6 +13247,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -13069,6 +13385,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -13200,6 +13520,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -13455,6 +13779,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -13589,6 +13917,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -13720,6 +14052,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -14137,6 +14473,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -14268,6 +14608,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -14407,6 +14751,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -14589,6 +14937,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -14720,6 +15072,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -14874,6 +15230,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -15080,6 +15440,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -15245,6 +15609,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -15376,6 +15744,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -15606,6 +15978,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -15781,6 +16157,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -15912,6 +16292,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -16049,6 +16433,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -16177,6 +16565,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -16321,6 +16713,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -16455,6 +16851,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -16583,6 +16983,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -16757,6 +17161,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -16891,6 +17299,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -17022,6 +17434,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -17221,6 +17637,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -17400,6 +17820,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "unary_selector",
           "named": true
         },
@@ -17541,6 +17965,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -17675,6 +18103,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -17806,6 +18238,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -17972,6 +18408,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -18178,6 +18618,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -18309,6 +18753,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -18507,6 +18955,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -18686,6 +19138,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -18820,6 +19276,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -18951,6 +19411,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -19206,6 +19670,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -19337,6 +19805,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -19501,6 +19973,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -19678,6 +20154,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -19809,6 +20289,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -20007,6 +20491,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -20160,6 +20648,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -20294,6 +20786,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -20425,6 +20921,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -20591,6 +21091,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -20814,6 +21318,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -20945,6 +21453,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -21178,6 +21690,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -21321,6 +21837,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -21484,6 +22004,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -21615,6 +22139,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -21773,6 +22301,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -22098,6 +22630,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -22229,6 +22765,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -22468,6 +23008,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -22611,6 +23155,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -22808,6 +23356,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -22939,6 +23491,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -23137,6 +23693,10 @@
           "named": true
         },
         {
+          "type": "switch_statement",
+          "named": true
+        },
+        {
           "type": "type_identifier",
           "named": true
         },
@@ -23328,6 +23888,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -23459,6 +24023,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -23688,6 +24256,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -23886,6 +24458,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -24068,6 +24644,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -24202,6 +24782,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -24333,6 +24917,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -24759,6 +25347,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -24890,6 +25482,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -25034,6 +25630,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -25239,6 +25839,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -25370,6 +25974,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -25505,6 +26113,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -25649,6 +26261,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -25780,6 +26396,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -25975,6 +26595,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -26214,6 +26838,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -26345,6 +26973,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -26574,6 +27206,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -26746,6 +27382,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -26877,6 +27517,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -27072,6 +27716,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -27331,6 +27979,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -27462,6 +28114,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -27691,6 +28347,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -27834,6 +28494,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -28059,6 +28723,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -28193,6 +28861,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -28321,6 +28993,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -28465,6 +29141,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -28606,6 +29286,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -28961,6 +29645,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -29125,6 +29813,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -29259,6 +29951,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -29387,6 +30083,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -29531,6 +30231,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -29665,6 +30369,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -29793,6 +30501,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -29952,6 +30664,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -30083,6 +30799,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -30326,6 +31046,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "type_identifier",
             "named": true
           },
@@ -30544,6 +31268,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -30678,6 +31406,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -30806,6 +31538,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -30950,6 +31686,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -31081,6 +31821,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -31216,6 +31960,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -31402,6 +32150,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -31533,6 +32285,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -31668,6 +32424,10 @@
         },
         {
           "type": "subscript",
+          "named": true
+        },
+        {
+          "type": "switch_statement",
           "named": true
         },
         {
@@ -31809,6 +32569,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {
@@ -31956,6 +32720,10 @@
             "named": true
           },
           {
+            "type": "switch_statement",
+            "named": true
+          },
+          {
             "type": "unary_selector",
             "named": true
           },
@@ -32087,6 +32855,10 @@
           },
           {
             "type": "subscript",
+            "named": true
+          },
+          {
+            "type": "switch_statement",
             "named": true
           },
           {

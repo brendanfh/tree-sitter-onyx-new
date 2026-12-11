@@ -4678,10 +4678,6 @@
         },
         {
           "type": "SYMBOL",
-          "name": "switch_statement"
-        },
-        {
-          "type": "SYMBOL",
           "name": "case_statement"
         },
         {
@@ -5831,6 +5827,10 @@
           {
             "type": "SYMBOL",
             "name": "cast_expression"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "switch_statement"
           },
           {
             "type": "SYMBOL",
