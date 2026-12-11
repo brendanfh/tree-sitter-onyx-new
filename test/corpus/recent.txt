@@ -530,8 +530,7 @@ main :: () {
     w := a + b if c && d else e
     y := do { 1 }
     typed := do -> i32 { return 1 }
-    early := do return 1
-    do println(2)
+    do { println(2) }
     if ready do return 1
     if ready do x := 1
 }
@@ -550,7 +549,6 @@ main :: () {
         (block
           (declaration
             (identifier)
-            (operator)
             (if_expression
               (int_literal)
               (keyword)
@@ -560,23 +558,21 @@ main :: () {
           (automatic_semicolon)
           (declaration
             (identifier)
-            (operator)
-            (if_expression
-              (binary_expression
+            (binary_expression
+              (identifier)
+              (operator)
+              (if_expression
                 (identifier)
-                (operator)
-                (identifier))
-              (keyword)
-              (binary_expression
-                (identifier)
-                (operator)
-                (identifier))
-              (keyword)
-              (identifier)))
+                (keyword)
+                (binary_expression
+                  (identifier)
+                  (operator)
+                  (identifier))
+                (keyword)
+                (identifier))))
           (automatic_semicolon)
           (declaration
             (identifier)
-            (operator)
             (do_expression
               (keyword)
               (block
@@ -585,7 +581,6 @@ main :: () {
           (automatic_semicolon)
           (declaration
             (identifier)
-            (operator)
             (do_expression
               (keyword)
               (type_identifier)
@@ -595,26 +590,20 @@ main :: () {
                   (int_literal))
                 (automatic_semicolon))))
           (automatic_semicolon)
-          (declaration
-            (identifier)
-            (operator)
-            (do_expression
-              (keyword)
-              (return_statement
-                (keyword)
-                (int_literal))))
-          (automatic_semicolon)
-          (do_expression
+          (block
             (keyword)
-            (identifier)
-            (proc_call
-              (argument
-                (int_literal))))
+            (block
+              (block
+                (identifier)
+                (proc_call
+                  (argument
+                    (int_literal)))
+                (automatic_semicolon))))
           (automatic_semicolon)
           (if_statement
             (keyword)
             (identifier)
-            (do_expression
+            (block
               (keyword)
               (return_statement
                 (keyword)
@@ -623,11 +612,10 @@ main :: () {
           (if_statement
             (keyword)
             (identifier)
-            (do_expression
+            (block
               (keyword)
               (declaration
                 (identifier)
-                (operator)
                 (int_literal))))
           (automatic_semicolon)))))
   (automatic_semicolon))
